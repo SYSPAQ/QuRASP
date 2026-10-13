@@ -12,6 +12,7 @@ pub mod pass_manager;
 pub mod qft;
 pub mod representation;
 pub mod state_vector;
+pub mod mps;
 
 pub use backends::{DensityMatrixSimResult, StateVectorSimResult};
 pub use circuit::quantum_circuit::QuantumCircuit;
