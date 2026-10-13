@@ -20,7 +20,3 @@ path = "src/lib.rs"
 name = "qurasp"
 path = "src/main.rs"
 
-[[bin]]
-name = "qft"
-path = "qft.rs"
-

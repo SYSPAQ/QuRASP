@@ -8,3 +8,20 @@ Cargo.lock
 # OS
 .DS_Store
 Thumbs.db
+# Build artifacts
+/target/
+*.exe
+*.pdb
+
+# Local files
+.vscode/
+
+# Local examples and test artifacts
+/examples/
+/test_circuit.json
+/test_user_circuit.rs
+
+# Build artifacts
+/target/
+*.exe
+*.pdb
