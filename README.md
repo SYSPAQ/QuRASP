@@ -201,8 +201,7 @@ If you use QuRASP in your research, please cite the software:
 > Accelerated Simulation Platform, version 1.0.0 (2026). Zenodo.
 > https://doi.org/10.5281/zenodo.24681365
 
-The source code is at https://github.com/SYSPAQ/QuRASP. A machine-readable citation is in
-[`CITATION.cff`](CITATION.cff).
+Source code: https://github.com/SYSPAQ/QuRASP
 
 ## License
 
