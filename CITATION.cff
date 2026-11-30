@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use QuRASP, please cite it as below."
+title: "QuRASP: Quantum Rust Accelerated Simulation Platform"
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+authors:
+  - family-names: Bantupalli
+    given-names: Rohit
+    affiliation: "Indian Institute of Information Technology Sri City"
+    email: rohit.b@iiits.in
+  - family-names: Deshmukh
+    given-names: Aditya
+    affiliation: "Indian Institute of Information Technology Sri City"
+  - family-names: Muttadi
+    given-names: Sahasra
+    affiliation: "Indian Institute of Information Technology Sri City"
+  - family-names: Sutradhar
+    given-names: Kartick
+    affiliation: "Indian Institute of Information Technology Sri City"
+  - family-names: Halavar
+    given-names: Bheemappa
+    affiliation: "Indian Institute of Information Technology Sri City"
+keywords:
+  - quantum circuit simulation
+  - state vector
+  - density matrix
+  - quantum noise
+  - Rust
+repository-code: "https://github.com/SYSPAQ/QuRASP"

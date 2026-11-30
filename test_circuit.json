@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "num_qubits": 3,
+  "ops": [
+    { "op": "h", "targets": [0] },
+    { "op": "cx", "controls": [0], "targets": [1] },
+    { "op": "cx", "controls": [1], "targets": [2] },
+    { "op": "measure", "qubit": 0, "cbit": 0 },
+    { "op": "measure", "qubit": 1, "cbit": 1 },
+    { "op": "measure", "qubit": 2, "cbit": 2 }
+  ]
+}

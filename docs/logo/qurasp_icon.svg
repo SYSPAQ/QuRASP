@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs><mask id="cut1" maskUnits="userSpaceOnUse" x="-272.0" y="-276.0" width="800.0" height="800.0"><rect x="-272.0" y="-276.0" width="800.0" height="800.0" fill="white"/><line x1="128" y1="124" x2="214.27" y2="210.27" stroke="black" stroke-width="38.00" stroke-linecap="round"/></mask></defs>
+  <g mask="url(#cut1)">
+    <ellipse cx="128" cy="124" rx="88.0" ry="28.16" transform="rotate(-18 128 124)" fill="none" stroke="#2BB3A3" stroke-width="7.00"/>
+    <circle cx="128" cy="124" r="88.0" fill="none" stroke="#14213D" stroke-width="22.00"/>
+  </g>
+  <line x1="128" y1="124" x2="214.27" y2="210.27" stroke="#D2603A" stroke-width="22.00" stroke-linecap="round"/>
+  <circle cx="128" cy="124" r="17.00" fill="#D2603A"/>
+</svg>

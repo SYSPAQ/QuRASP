@@ -1,0 +1,33 @@
+QuRASP test run
+
+[1 Bell state] state vector, 2 qubits
+  |00>  amplitude +0.7071067812 +0.0000000000i  probability 0.5000000000
+  |11>  amplitude +0.7071067812 +0.0000000000i  probability 0.5000000000
+[2 GHZ state] state vector, 3 qubits
+  |000>  amplitude +0.7071067812 +0.0000000000i  probability 0.5000000000
+  |111>  amplitude +0.7071067812 +0.0000000000i  probability 0.5000000000
+[3 QFT of |001> on 3 qubits] state vector, 3 qubits
+  |000>  amplitude +0.1964237396 -0.2939689006i  probability 0.1250000000
+  |001>  amplitude +0.3467599613 -0.0689748448i  probability 0.1250000000
+  |010>  amplitude +0.2939689006 +0.1964237396i  probability 0.1250000000
+  |011>  amplitude +0.0689748448 +0.3467599613i  probability 0.1250000000
+  |100>  amplitude -0.1964237396 +0.2939689006i  probability 0.1250000000
+  |101>  amplitude -0.3467599613 +0.0689748448i  probability 0.1250000000
+  |110>  amplitude -0.2939689006 -0.1964237396i  probability 0.1250000000
+  |111>  amplitude -0.0689748448 -0.3467599613i  probability 0.1250000000
+[4] 16-qubit layered circuit (gate fusion path): optimized vs unoptimized
+  norm 1.0000000000
+  probability |0000000000000000> 0.0000119876
+  fidelity optimized vs unoptimized 1.0000000000
+[5] Bell state as a density matrix
+  purity 1.0000000000
+  purity of qubit 0 after tracing out qubit 1 0.5000000000
+  probabilities 0.5000000000 0.0000000000 0.0000000000 0.5000000000
+  <Z0> 0.0000000000
+[6] Bell state with depolarizing noise (p = 0.01 after 1-qubit gates, 0.02 after 2-qubit gates)
+  purity 0.9556559575
+  probabilities 0.4946666667 0.0053333333 0.0053333333 0.4946666667
+  fidelity with the ideal Bell state 0.9774755556
+[7] X on one qubit with amplitude damping (gamma = 0.1)
+  probabilities 0.1000000000 0.9000000000
+  <Z0> -0.8000000000

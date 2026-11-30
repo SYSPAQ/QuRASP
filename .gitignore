@@ -1,0 +1,13 @@
+/target
+.vscode/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.exe
+*.pdb
+compare/quest/
+bench_results_paper_full/
+fidelity_export.jsonl
+examples/qurasp_user_*.rs
+fidelity_results.csv
+quest_fidelity_results.csv
