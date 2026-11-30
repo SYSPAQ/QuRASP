@@ -10,6 +10,7 @@ parallel execution on multicore CPUs.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Rust 1.85+](https://img.shields.io/badge/rust-1.85%2B-orange.svg)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24681365.svg)](https://doi.org/10.5281/zenodo.24681365)
 
 QuRASP represents a circuit once, in an intermediate representation, and runs it on either a pure
 state (2^n amplitudes) or a mixed state (4^n density-matrix elements). Circuits come from the
@@ -197,10 +198,11 @@ QuRASP/
 If you use QuRASP in your research, please cite the software:
 
 > R. Bantupalli, A. Deshmukh, S. Muttadi, K. Sutradhar, B. Halavar, QuRASP: Quantum Rust
-> Accelerated Simulation Platform, version 1.0.0 (2026). https://github.com/SYSPAQ/QuRASP
+> Accelerated Simulation Platform, version 1.0.0 (2026). Zenodo.
+> https://doi.org/10.5281/zenodo.24681365
 
-A machine-readable citation is in [`CITATION.cff`](CITATION.cff); GitHub's "Cite this repository"
-button uses it.
+The source code is at https://github.com/SYSPAQ/QuRASP. A machine-readable citation is in
+[`CITATION.cff`](CITATION.cff); GitHub's "Cite this repository" button uses it.
 
 ## License
 
