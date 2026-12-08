@@ -153,15 +153,16 @@ density-matrix results, the noise channels, measurement and sampling, and JSON i
 
 | Step | Command | Time |
 |---|---|---|
-| QuRASP experiments (Tables 3–8, Figs. 2–10) | `./run_paper_benchmarks_full.sh` | 1.5–2 h |
+| Correctness checks against closed-form results | `cargo run --release --bin paper_validation -- --max-qubits 28` | 3–4 min |
+| QuRASP experiments (state vector and density matrix scaling, workloads, noise, optimization; Figs. 2–8) | `./run_paper_benchmarks_full.sh` | 1.5–2 h |
 | Quick check at small sizes | `./run_paper_benchmarks_full.sh --quick` | minutes |
 | Qiskit Aer on the identical circuits | `./run_aer_paper.sh` | 30–45 min |
 | Fidelity against QuEST | `compare/build_quest.sh`, then `cargo run --release --bin paper_fidelity_full` and `python3 paper_bench/quest_fidelity.py fidelity_export.jsonl` | minutes |
-| Strong scaling, memory bandwidth, gate fusion and hybrid cores | see [scaling/README.md](scaling/README.md) | 8–12 h |
+| Strong scaling, memory bandwidth, gate fusion and hybrid cores (Figs. 9–11) | see [scaling/README.md](scaling/README.md) | 8–12 h |
 
-Results go to `bench_results_paper_full/<date_time>/`. The comparisons need Python 3 with
+Results go to `bench_results_paper_full/<date_time>/` and `scaling/results/`. The comparisons need Python 3 with
 `numpy`, `qiskit` and `qiskit-aer`; QuEST needs `git`, `cmake` and a C++17 compiler. The
-experiments in the paper ran on an Intel Core i9-12900F (24 threads, 64 GB) under Ubuntu 22.04.
+experiments in the paper ran on an Intel Core i9-12900F (8 performance and 8 efficiency cores, 24 logical CPUs, 64 GB) under Ubuntu 22.04.
 
 ## Repository structure
 
