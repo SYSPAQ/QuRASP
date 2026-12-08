@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use QuRASP, please cite it as below."
 title: "QuRASP: Quantum Rust Accelerated Simulation Platform"
-version: 1.0.0
+version: 1.0.1
 doi: 10.5281/zenodo.24681365
-date-released: 2026-11-30
+date-released: 2026-12-08
 license: MIT
 authors:
   - family-names: Bantupalli
@@ -32,4 +32,7 @@ repository-code: "https://github.com/SYSPAQ/QuRASP"
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24681365
-    description: "Zenodo archive of QuRASP v1.0.0"
+    description: "Zenodo archive of QuRASP, all versions"
+  - type: doi
+    value: 10.5281/zenodo.24971322
+    description: "Zenodo archive of QuRASP v1.0.1"
