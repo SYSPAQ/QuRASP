@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
-cd "$(dirname "$0")/../.."
-cargo run --release --quiet --example test_run > cpc/test_run/output.txt
+cd "$(dirname "$0")/.."
+cargo run --release --quiet --example test_run > test_run/output.txt
 awk -v tol=1e-8 '
   NR == FNR { ref[FNR] = $0; nref = FNR; next }
   {
@@ -18,5 +18,5 @@ awk -v tol=1e-8 '
   END {
     if (nout != nref) { printf "expected %d lines, got %d\n", nref, nout; bad++ }
     if (bad) { print "TEST RUN FAILED"; exit 1 }
-    print "TEST RUN PASSED: output matches cpc/test_run/expected_output.txt"
-  }' cpc/test_run/expected_output.txt cpc/test_run/output.txt
+    print "TEST RUN PASSED: output matches test_run/expected_output.txt"
+  }' test_run/expected_output.txt test_run/output.txt

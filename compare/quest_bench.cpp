@@ -102,7 +102,7 @@ int main(int argc, char** argv) {
 
     initQuESTEnv();
 
-    Qureg q = createCustomQureg(n, dm ? 1 : 0, 0, 0, 1);
+    Qureg q = createCustomQureg(n, dm ? 1 : 0, 0, 0, getQuESTEnv().isMultithreaded);
 
     run(q, gates, dm, p1, gamma, p2);
     double best = 1e300;
