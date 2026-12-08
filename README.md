@@ -143,7 +143,7 @@ each element as `[re, im]`:
 
 ```bash
 cargo test --release            # unit and integration tests
-./cpc/test_run/run_test.sh      # reference test run against cpc/test_run/expected_output.txt
+./test_run/run_test.sh          # reference test run against test_run/expected_output.txt
 ```
 
 The tests check every gate kernel against reference matrices, fused against unfused execution,
@@ -157,6 +157,7 @@ density-matrix results, the noise channels, measurement and sampling, and JSON i
 | Quick check at small sizes | `./run_paper_benchmarks_full.sh --quick` | minutes |
 | Qiskit Aer on the identical circuits | `./run_aer_paper.sh` | 30–45 min |
 | Fidelity against QuEST | `compare/build_quest.sh`, then `cargo run --release --bin paper_fidelity_full` and `python3 paper_bench/quest_fidelity.py fidelity_export.jsonl` | minutes |
+| Strong scaling, memory bandwidth, gate fusion and hybrid cores | see [scaling/README.md](scaling/README.md) | 8–12 h |
 
 Results go to `bench_results_paper_full/<date_time>/`. The comparisons need Python 3 with
 `numpy`, `qiskit` and `qiskit-aer`; QuEST needs `git`, `cmake` and a C++17 compiler. The
@@ -182,7 +183,8 @@ QuRASP/
 ├── examples/              example programs and the reference test run
 ├── tests/                 integration tests
 ├── docs/                 user manual (USER_MANUAL.md) and logo files
-├── cpc/                   CPC Program Library submission: requirements and test run
+├── test_run/              reference test run and its expected output
+├── scaling/               strong scaling, memory bandwidth and hybrid-core experiments
 ├── paper_bench/           paper workloads, fidelity checks, Aer timing, tables
 ├── compare/               QuEST build script and comparison program
 ├── run_paper_benchmarks_full.sh
