@@ -15,4 +15,4 @@ jobs:
       - name: Tests
         run: cargo test --release
       - name: Reference test run
-        run: bash cpc/test_run/run_test.sh
+        run: bash test_run/run_test.sh
